@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Нейро-ЭВМ Лаборатория</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --amber: #ffb000;
+    --green: #3fb950;
+    --dim: #8b949e;
+    --text: #e6edf3;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Courier New', Courier, monospace;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .screen {
+    max-width: 720px;
+    width: 100%;
+    background: var(--panel);
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 40px 36px;
+    box-shadow: 0 0 40px rgba(255, 176, 0, 0.06);
+  }
+  .header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .led {
+    width: 12px; height: 12px;
+    background: var(--green);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--green);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+  h1 {
+    font-size: clamp(1.2rem, 4vw, 1.9rem);
+    color: var(--amber);
+    letter-spacing: 1px;
+    font-weight: bold;
+  }
+  .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 32px; }
+  .terminal {
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    background: #0a0d12;
+    padding: 20px;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    margin-bottom: 32px;
+  }
+  .prompt { color: var(--green); }
+  .cmd { color: var(--text); }
+  .out { color: var(--dim); }
+  .out b { color: var(--amber); font-weight: normal; }
+  .cursor {
+    display: inline-block;
+    width: 9px; height: 1.1em;
+    background: var(--green);
+    vertical-align: text-bottom;
+    animation: blink 1s step-end infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  .links { display: flex; flex-wrap: wrap; gap: 14px; }
+  .links a {
+    color: var(--amber);
+    text-decoration: none;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+  }
+  .links a:hover {
+    border-color: var(--amber);
+    background: rgba(255, 176, 0, 0.08);
+  }
+  .footer { margin-top: 32px; color: var(--dim); font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div class="header">
+    <div class="led"></div>
+    <h1>НЕЙРО-ЭВМ ЛАБОРАТОРИЯ</h1>
+  </div>
+  <div class="subtitle">АНО «Нейро-ЭВМ Мануфактура» · исследования в области искусственного интеллекта</div>
+  <div class="terminal">
+    <div><span class="prompt">nevmlab:~$</span> <span class="cmd">status --site</span></div>
+    <div class="out">загрузка... <b>[OK]</b></div>
+    <div class="out">конфигурация вычислительного блока... <b>[OK]</b></div>
+    <div class="out">магистраль данных... <b>[СИНХРОНИЗАЦИЯ]</b></div>
+    <div><span class="prompt">nevmlab:~$</span> <span class="cmd">launch</span> <span class="cursor"></span></div>
+  </div>
+  <div class="links">
+    <a href="https://vk.ru/nevmlab" target="_blank" rel="noopener">ВКонтакте</a>
+    <a href="https://t.me/nevmlab" target="_blank" rel="noopener">Telegram</a>
+  </div>
+  <div class="footer">© 2026 АНО «Нейро-ЭВМ Мануфактура»</div>
+</div>
+</body>
+</html>
