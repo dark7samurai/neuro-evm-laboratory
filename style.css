@@ -53,6 +53,7 @@ h1 {
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 30px;
+  justify-content: center;
 }
 .nav a, .links a {
   color: var(--amber);
@@ -99,7 +100,7 @@ h1 {
   line-height: 1.8;
 }
 .wip { color: var(--dim); font-style: italic; margin-top: 14px; }
-.links { display: flex; flex-wrap: wrap; gap: 14px; }
+.links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 .footer {
   margin-top: 32px;
   color: var(--dim);
