@@ -42,12 +42,6 @@ h1 {
   letter-spacing: 1px;
   font-weight: bold;
 }
-.crumb {
-  color: var(--dim);
-  font-size: 0.9rem;
-  margin: 6px 0 4px 26px;
-  letter-spacing: 1px;
-}
 .subtitle {
   color: var(--text);
   font-size: 0.98rem;
@@ -73,6 +67,12 @@ h1 {
 .nav a:hover, .links a:hover {
   border-color: var(--amber);
   background: rgba(255, 176, 0, 0.08);
+}
+.nav a.active {
+  border-color: var(--amber);
+  background: rgba(255, 176, 0, 0.12);
+  color: var(--amber);
+  box-shadow: 0 0 10px rgba(255, 176, 0, 0.35);
 }
 .terminal {
   border: 1px solid var(--border);
