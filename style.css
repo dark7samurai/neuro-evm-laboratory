@@ -116,6 +116,7 @@ h1 {
   line-height: 1.8;
 }
 .wip { color: var(--dim); font-style: italic; margin-top: 14px; }
+.dir { color: var(--amber); font-weight: bold; }
 .links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 .footer {
   margin-top: 32px;
