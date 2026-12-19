@@ -59,10 +59,16 @@ h1 {
 }
 .nav {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 10px;
   margin-top: 26px;
   margin-bottom: 30px;
+  align-items: center;
+}
+.nav-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
   justify-content: center;
 }
 .nav a, .links a {
@@ -83,6 +89,23 @@ h1 {
   background: rgba(255, 176, 0, 0.12);
   color: var(--amber);
   box-shadow: 0 0 10px rgba(255, 176, 0, 0.35);
+}
+.cta {
+  display: inline-block;
+  color: var(--bg);
+  background: var(--amber);
+  border: 1px solid var(--amber);
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 12px rgba(255, 176, 0, 0.45);
+  transition: all 0.2s;
+}
+.cta:hover {
+  background: #ffc23d;
+  box-shadow: 0 0 20px rgba(255, 176, 0, 0.6);
 }
 .terminal {
   border: 1px solid var(--border);
