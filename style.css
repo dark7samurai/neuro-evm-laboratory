@@ -142,7 +142,7 @@ h1 {
 .dir { color: var(--amber); font-weight: bold; }
 .links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 .footer {
-  margin-top: 32px;
+  margin-top: 16px;
   color: var(--dim);
   font-size: 0.8rem;
   text-align: center;
