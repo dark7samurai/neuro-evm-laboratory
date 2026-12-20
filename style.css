@@ -20,7 +20,7 @@ body {
   padding: 24px 16px;
 }
 .screen {
-  max-width: 780px;
+  max-width: 960px;
   width: 100%;
   background: var(--panel);
   border: 1px solid var(--border);
