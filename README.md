@@ -1,15 +1,11 @@
-# nevmlab-site
+# Нейро-ЭВМ Лаборатория
 
-Сайт Нейро-ЭВМ Лаборатории (АНО «Нейро-ЭВМ Мануфактура»).
+- https://neuro-evm-laboratory.ru
+- https://нейро-эвм-лаборатория.рф
+- https://neuro-evm-lab.ru
 
-- Домен: neuro-evm-lab.ru
-- Хостинг: GitHub Pages (ветка `main`)
+---
 
-## Структура
+✯ Per Aspera Ad Astra ✯
 
-- `index.html` — главная страница
-- `CNAME` — привязка домена к GitHub Pages
-
-## Локальная разработка
-
-Файлы — статические HTML/CSS, никаких сборочных шагов не требуется.
+[dark7samurai](https://github.com/dark7samurai) © 2026 | 18+
